@@ -6,8 +6,7 @@ import { FaPencil, FaSquare, FaCircle } from "react-icons/fa6";
 
 
 
-
-function Bar( {set_cir, no_cir }) {
+function Bar({ selectedTool, setSelectedTool }) {
 
 
 
@@ -16,11 +15,15 @@ function Bar( {set_cir, no_cir }) {
     
      <div className="toolbar">
 
-      <button><FaPencil /></button>
-      <button><FaSquare /></button>
-      <button onClick={()=>{
-        set_cir(!no_cir);
-      }}><FaCircle /></button>
+      <button onClick={ ()=>{
+        setSelectedTool("pencil");
+        
+        
+      }}><FaPencil /></button>
+
+
+      <button ><FaSquare /></button>
+      <button><FaCircle /></button>
 
     </div>
   );
